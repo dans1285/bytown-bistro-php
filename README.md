@@ -2,6 +2,8 @@
 
 A small dynamic website for a fictional Ottawa restaurant. Visitors can browse the specials and upcoming events and sign up for the newsletter. Staff log in to a protected admin area to view the mailing list.
 
+**[Design notes: principles, decisions, and problems solved](DESIGN.md)**
+
 ![Home page](docs/index.png)
 
 ## Features
